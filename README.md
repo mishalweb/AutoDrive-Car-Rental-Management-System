@@ -112,3 +112,20 @@ Replace YOUR-USERNAME. The database, build outputs and local configuration are i
 ## Verification status
 
 Source files were generated and the XML/project archive checked. The generation environment does not provide Windows, WPF or a .NET SDK, so compiling, launching and executing the test scenarios must be done on Windows. See `TESTING.md` for the suggested acceptance checks. No runtime test results are claimed.
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Vehicle Management
+![Vehicles](screenshots/vehicles.png)
+
+### Customer Management
+![Customers](screenshots/customers.png)
+
+### Rental Management
+![Rentals](screenshots/rentals.png)
